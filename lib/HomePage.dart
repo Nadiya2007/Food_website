@@ -20,7 +20,9 @@ class HomePage extends StatelessWidget {
        body: GridView.builder(
         itemCount:Database.itemList.length,
         gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-        crossAxisCount: 2,crossAxisSpacing: 10,mainAxisSpacing: 10),
+        crossAxisCount: 2,
+        crossAxisSpacing: 10,
+        mainAxisSpacing: 10),
          itemBuilder: ( context ,index ){
           return ClipRRect(
             child: Container(
@@ -32,14 +34,17 @@ class HomePage extends StatelessWidget {
                     width:double.infinity,
                     decoration:BoxDecoration(
                       borderRadius: BorderRadius.circular(15),
-                      image: DecorationImage(image: AssetImage(Database.itemList[index]["image"]!),
+                      image: DecorationImage(
+                        image: AssetImage(Database.itemList[index]["image"]!),
                       fit: BoxFit.cover)
                     ) ,
                   ),
                   SizedBox(height: 8),
-                  Text(Database.itemList[index]["title"]!,style: TextStyle(color: Colors.white)),
+                  Text(Database.itemList[index]["title"]!,
+                  style: TextStyle(color: Colors.white)),
                   SizedBox(height: 3),
-                  Text(Database.itemList[index]["place"]!,style:TextStyle(color: Colors.grey[400])),
+                  Text(Database.itemList[index]["place"]!,
+                  style:TextStyle(color: Colors.grey[400])),
                 ],
               )
             ),
